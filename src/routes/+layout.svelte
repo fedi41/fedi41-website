@@ -15,8 +15,7 @@
 
 <Background />
 
-<BottomBar />
-
 <Window>
     {@render children()}
+    <BottomBar />
 </Window>

@@ -1,8 +1,7 @@
 <script>
-    let { children } = $props();
+    import { windowState } from "#lib/windowState.svelte.js";
 
-    let x = $state(0);
-    let y = $state(0);
+    let { children } = $props();
 
     let dragging = false;
     let startX = 0;
@@ -11,8 +10,8 @@
     function startDrag(event) {
         dragging = true;
 
-        startX = event.clientX - x;
-        startY = event.clientY - y;
+        startX = event.clientX - windowState.x;
+        startY = event.clientY - windowState.y;
 
         event.currentTarget.setPointerCapture(event.pointerId);
     }
@@ -20,8 +19,8 @@
     function drag(event) {
         if (!dragging) return;
 
-        x = event.clientX - startX;
-        y = event.clientY - startY;
+        windowState.x = event.clientX - startX;
+        windowState.y = event.clientY - startY;
     }
 
     function stopDrag() {
@@ -29,7 +28,10 @@
     }
 </script>
 
-<div class="window" style:transform="translate({x}px, {y}px)">
+<div
+    class="window"
+    style:transform="translate(calc(-50% + {windowState.x}px), calc(-50% + {windowState.y}px))"
+>
     <div
         class="titlebar"
         onpointerdown={startDrag}
@@ -50,8 +52,8 @@
         left: 50%;
         transform: translate(-50%, -50%);
 
-        width: 800px;
-        height: 600px;
+        width: 1000px;
+        height: 700px;
 
         background: #eee;
         border: 1px solid #333;

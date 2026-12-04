@@ -30,7 +30,7 @@
         <span>[fedi41.com]</span>
         <a href="/">0:home</a>
         <a href="/about">1:about</a>
-        <a href="/guest book">2:guest book</a>
+        <a href="/guest-book">2:guest book</a>
         <a href="/links">3:links</a>
         <a href="/test">4:test</a>
     </div>

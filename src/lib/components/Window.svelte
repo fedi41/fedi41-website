@@ -25,6 +25,14 @@
 
     function stopDrag() {
         dragging = false;
+
+        localStorage.setItem(
+            "window-position",
+            JSON.stringify({
+                x: windowState.x,
+                y: windowState.y,
+            }),
+        );
     }
 </script>
 

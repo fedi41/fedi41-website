@@ -5,7 +5,7 @@
 <p>---</p>
 <p>
     Currently I am taking part at the <a href="https://adventofcode.com">
-        Advent of Code
+        [Advent of Code]
     </a>. And as a result of my procrastination, this website came to be
 </p>
 <hr />

@@ -53,8 +53,8 @@
         width: 800px;
         height: 600px;
 
-        background: #000;
-        border: 1px solid #111;
+        background: #eee;
+        border: 1px solid #333;
         overflow: hidden;
     }
 
@@ -66,8 +66,8 @@
         align-items: center;
         justify-content: space-between;
 
-        background: #000;
-        border-bottom: 1px solid #444;
+        background: #eee;
+        border-bottom: 1px solid #333;
         cursor: grab;
         user-select: none;
         touch-action: none;

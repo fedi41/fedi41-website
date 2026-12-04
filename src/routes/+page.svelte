@@ -4,7 +4,7 @@
 </p>
 <p>---</p>
 <p>
-    currently I am taking part at the <a href="https://adventofcode.com">
+    Currently I am taking part at the <a href="https://adventofcode.com">
         Advent of Code
     </a>. And as a result of my procrastination, this website came to be
 </p>

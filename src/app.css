@@ -1,8 +1,15 @@
-
 @import url('https://fonts.googleapis.com/css2?family=DM+Mono&display=swap');
 
+@font-face {
+    font-family: "JetBrainsMono Nerd Font";
+    src: url("/fonts/JetBrainsMonoNerdFont-Regular.woff2") format("woff2");
+    font-weight: normal;
+    font-style: normal;
+}
+
+
 :root {
-    font-family: 'DM Mono', monospace;
+    font-family: "JetBrainsMono Nerd Font", monospace;
     background: #eee;
     color: #111;
     line-height: 5px;

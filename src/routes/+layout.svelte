@@ -4,6 +4,7 @@
     import type { LayoutProps } from "./$types";
     import Background from "#lib/components/Background.svelte";
     import Window from "#lib/components/Window.svelte";
+    import BottomBar from "#lib/components/BottomBar.svelte";
 
     let { children }: LayoutProps = $props();
 </script>
@@ -13,6 +14,8 @@
 </svelte:head>
 
 <Background />
+
+<BottomBar />
 
 <Window>
     {@render children()}

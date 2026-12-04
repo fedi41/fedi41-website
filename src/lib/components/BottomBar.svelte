@@ -53,7 +53,7 @@
         flex: row;
         justify-content: space-between;
 
-        padding: 10px 10px;
+        padding: 2px;
 
         bottom: 0;
         left: 0;

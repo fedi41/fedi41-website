@@ -3,7 +3,9 @@
 </script>
 
 <div class="sidebar">
-    <section style="color:white;">clicky stuff</section>
+    <section>--^.^--</section>
+    <hr />
+    <hr />
     <section>
         <BadgeBar></BadgeBar>
         <iframe
@@ -23,7 +25,7 @@
         left: 0;
         top: 0;
         height: 100%;
-        width: 89px;
+        width: 95px;
         background-color: #eee;
         background-image: url("/assets/sidebarblue.png");
         border-right: 1px solid #111;
@@ -33,10 +35,9 @@
         gap: 2px;
     }
     .sidebar section {
-        border-bottom: 1px solid #111;
-        border-top: 1px solid #111;
         display: flex;
         flex-direction: column;
+        align-items: center;
         gap: 0;
     }
 </style>

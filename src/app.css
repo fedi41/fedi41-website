@@ -1,5 +1,6 @@
-/*@import url('https://fonts.googleapis.com/css2?family=DM+Mono&display=swap');
-*/
+/*@import url('https://fonts.googleapis.com/css2?family=DM+Mono&display=swap');*/
+
+
 @font-face {
     font-family: "JetBrainsMono Font";
     src: url("/fonts/JetBrainsMono-Regular.woff2") format("woff2");
@@ -17,6 +18,9 @@
 
 * {
     box-sizing: border-box;
+}
+a {
+    color: blue;
 }
 
 body {

@@ -25,13 +25,14 @@
     .badges {
         display: flex;
         flex-direction: column;
-        gap: 4px;
         align-items: center;
     }
 
     .badges img {
         width: 88px;
         height: 31px;
+        margin: 0;
+        padding: 0;
         object-fit: contain;
         image-rendering: pixelated;
     }

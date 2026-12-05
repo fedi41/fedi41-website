@@ -60,8 +60,8 @@
         left: 50%;
         transform: translate(-50%, -50%);
 
-        width: 1000px;
-        height: 700px;
+        width: 900px;
+        height: 600px;
 
         background: #eee;
         border: 1px solid #333;
@@ -77,6 +77,7 @@
         justify-content: space-between;
 
         background: #eee;
+        background-image: url("/assets/schlange.png");
         border-bottom: 1px solid #333;
         cursor: grab;
         user-select: none;

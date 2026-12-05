@@ -4,22 +4,22 @@
         {
             name: "onio.club",
             link: "https://onio.club",
-            image: "https://onio.club/buttons/oniobutton2.gif",
+            image: "/buttons/oniobutton2.gif",
         },
         {
             name: "melonland forum",
             link: "https://forum.melonland.net/",
-            image: "/assets/buttons/melon.gif",
+            image: "/buttons/melon.gif",
         },
         {
             name: "nightscape",
             link: "https://nightscape.xobyte.org/",
-            image: "https://nightscape.xobyte.org/buttons/nightscape.gif",
+            image: "/buttons/nightscape.gif",
         },
         {
             name: "neovim",
             link: "#",
-            image: "/assets/buttons/neovim.gif",
+            image: "/buttons/neovim.gif",
         },
     ];
 </script>

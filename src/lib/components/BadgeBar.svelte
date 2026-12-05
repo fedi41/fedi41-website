@@ -10,6 +10,11 @@
             link: "https://forum.melonland.net/",
             image: "/assets/buttons/melon.gif",
         },
+        {
+            name: "nightscape",
+            link: "https://nightscape.xobyte.org/",
+            image: "https://nightscape.xobyte.org/buttons/nightscape.gif",
+        },
     ];
 </script>
 
@@ -28,6 +33,10 @@
         align-items: center;
     }
 
+    .badges a {
+        margin: 0;
+        padding: 0;
+    }
     .badges img {
         width: 88px;
         height: 31px;

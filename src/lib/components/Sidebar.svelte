@@ -6,6 +6,14 @@
     <section style="color:white;">clicky stuff</section>
     <section>
         <BadgeBar></BadgeBar>
+        <iframe
+            src="//incr.easrng.net/badge?key=fedi41"
+            style="background: url(//incr.easrng.net/bg.gif)"
+            title="increment badge"
+            width="88"
+            height="31"
+            frameborder="0"
+        ></iframe>
     </section>
 </div>
 
@@ -28,6 +36,7 @@
         border-bottom: 1px solid #111;
         border-top: 1px solid #111;
         display: flex;
+        flex-direction: column;
         gap: 0;
     }
 </style>

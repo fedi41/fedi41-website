@@ -26,7 +26,7 @@
         top: 0;
         height: 100%;
         width: 95px;
-        background-color: #eee;
+        background-color: transparent;
         background-image: url("/assets/sidebarblue.png");
         border-right: 1px solid #111;
 

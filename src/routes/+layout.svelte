@@ -6,8 +6,6 @@
     import Window from "#lib/components/Window.svelte";
     import BottomBar from "#lib/components/BottomBar.svelte";
     import Sidebar from "#lib/components/Sidebar.svelte";
-    import TrashBin from "#lib/components/TrashBin.svelte";
-    import Heading from "#lib/components/Heading.svelte";
 
     let { children }: LayoutProps = $props();
 </script>

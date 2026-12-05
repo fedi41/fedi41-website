@@ -66,6 +66,7 @@
         background: #eee;
         border: 1px solid #333;
         overflow: hidden;
+        box-shadow: 13px 13px 10px 10px #00000055;
     }
 
     .titlebar {

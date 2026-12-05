@@ -18,8 +18,6 @@
 
 <Background />
 
-<Heading></Heading>
-
 <Window>
     {@render children()}
     <BottomBar />

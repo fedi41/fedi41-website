@@ -3,7 +3,7 @@
 </script>
 
 <div class="sidebar">
-    <section>clicky stuff</section>
+    <section style="color:white;">clicky stuff</section>
     <section>
         <BadgeBar></BadgeBar>
     </section>
@@ -17,6 +17,7 @@
         height: 100%;
         width: 89px;
         background-color: #eee;
+        background-image: url("assets/sidebarblue.png");
         border-right: 1px solid #111;
 
         display: flex;

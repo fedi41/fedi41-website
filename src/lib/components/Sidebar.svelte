@@ -1,5 +1,5 @@
 <script>
-    import BadgeBar from "./BadgeBar.svelte";
+    import ButtonBar from "./ButtonBar.svelte";
 </script>
 
 <div class="sidebar">
@@ -7,7 +7,7 @@
     <hr />
     <hr />
     <section>
-        <BadgeBar></BadgeBar>
+        <ButtonBar></ButtonBar>
         <iframe
             src="//incr.easrng.net/badge?key=fedi41"
             style="background: url(//incr.easrng.net/bg.gif)"

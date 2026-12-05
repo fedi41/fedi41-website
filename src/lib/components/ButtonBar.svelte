@@ -1,4 +1,5 @@
 <script>
+    import Button from "./Button.svelte";
     const badges = [
         {
             name: "onio.club",
@@ -15,14 +16,17 @@
             link: "https://nightscape.xobyte.org/",
             image: "https://nightscape.xobyte.org/buttons/nightscape.gif",
         },
+        {
+            name: "neovim",
+            link: "#",
+            image: "/assets/buttons/neovim.gif",
+        },
     ];
 </script>
 
 <div class="badges">
     {#each badges as badge}
-        <a href={badge.link} target="_blank">
-            <img src={badge.image} alt={badge.name} />
-        </a>
+        <Button name={badge.name} link={badge.link} gif={badge.image}></Button>
     {/each}
 </div>
 

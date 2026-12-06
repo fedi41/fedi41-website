@@ -1,5 +1,5 @@
 <p>
-    It would be boring to just keep the 404 error here, so here I am writing a
-    small text for the people who thought that I am so fast at coding to make a
-    working guestbook for the very first version of my website.
+    For now, I have an atabook at <a href="https://fedi41.atabook.org">
+        fedi41.atabook.org
+    </a>. But I plan to make my own soon :D
 </p>

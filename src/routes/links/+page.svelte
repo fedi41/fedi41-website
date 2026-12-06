@@ -7,6 +7,11 @@
         Old website: <a href="https://fedi41.github.io/">[fedi41.github.io]</a>
     </li>
     <li>Minecraft: Fedi4</li>
+    <li>
+        Hackatime: <a href="https://hackatime.hackclub.com/@Fedi41">
+            [@Fedi41]
+        </a>
+    </li>
 </ul>
 <p>Past events, I have taken part:</p>
 <ul>
@@ -16,3 +21,13 @@
         </a>
     </li>
 </ul>
+<h2>My coding activity btw</h2>
+<a
+    href="https://heatmap.shymike.dev?id=36773&rounding=10&labels=true&year=current&theme=light&standalone=true"
+    title="Click to view detailed data for each day!"
+>
+    <img
+        alt="Hackatime activity heatmap"
+        src="https://heatmap.shymike.dev?id=36773&rounding=10&labels=true&year=current&theme=light"
+    />
+</a>

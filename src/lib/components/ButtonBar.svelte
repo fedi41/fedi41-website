@@ -22,6 +22,11 @@
             image: "/buttons/neovim.gif",
         },
         {
+            name: "fedi41",
+            link: "#",
+            image: "/buttons/fedi41.png",
+        },
+        {
             name: "hackclub",
             link: "https://hackclub.com/",
             image: "/buttons/hackclub.png",

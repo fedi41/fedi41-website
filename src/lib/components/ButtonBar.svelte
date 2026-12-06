@@ -26,6 +26,11 @@
             link: "https://hackclub.com/",
             image: "/buttons/hackclub.png",
         },
+        {
+            name: "winbows",
+            link: "https://winbows.neocities.org/",
+            image: "/buttons/winbows-btn.png",
+        },
     ];
 </script>
 

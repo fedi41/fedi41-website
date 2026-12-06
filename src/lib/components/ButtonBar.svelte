@@ -21,6 +21,11 @@
             link: "#",
             image: "/buttons/neovim.gif",
         },
+        {
+            name: "hackclub",
+            link: "https://hackclub.com/",
+            image: "/buttons/hackclub.png",
+        },
     ];
 </script>
 

@@ -17,16 +17,6 @@
             image: "/buttons/nightscape.gif",
         },
         {
-            name: "neovim",
-            link: "#",
-            image: "/buttons/neovim.gif",
-        },
-        {
-            name: "fedi41",
-            link: "#",
-            image: "/buttons/fedi41.png",
-        },
-        {
             name: "hackclub",
             link: "https://hackclub.com/",
             image: "/buttons/hackclub.png",
@@ -35,6 +25,16 @@
             name: "winbows",
             link: "https://winbows.neocities.org/",
             image: "/buttons/winbows-btn.png",
+        },
+        {
+            name: "neovim",
+            link: "#",
+            image: "/buttons/neovim.gif",
+        },
+        {
+            name: "fedi41",
+            link: "https://fedi41.com/",
+            image: "/buttons/fedi41.png",
         },
     ];
 </script>

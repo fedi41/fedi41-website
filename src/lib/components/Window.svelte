@@ -78,7 +78,7 @@
         justify-content: space-between;
 
         background: #eee;
-        background-image: url("/assets/schlange.png");
+        background-image: url("/assets/snake.png");
         border-bottom: 1px solid #333;
         cursor: grab;
         user-select: none;

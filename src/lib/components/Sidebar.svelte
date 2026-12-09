@@ -3,11 +3,13 @@
 </script>
 
 <div class="sidebar">
-    <section>--^.^--</section>
+    <section style="color: #5522ff;">--^.^--</section>
     <hr />
     <hr />
     <section>
+        <p>My favorite Sites!</p>
         <ButtonBar></ButtonBar>
+        <img src="/assets/morebuttons.png" alt="" />
         <iframe
             src="//incr.easrng.net/badge?key=fedi41"
             style="background: url(//incr.easrng.net/bg.gif)"
@@ -25,7 +27,7 @@
         left: 0;
         top: 0;
         height: 100%;
-        width: 95px;
+        width: 100px;
         background-color: transparent;
         background-image: url("/assets/sidebarblue.png");
         border-right: 1px solid #111;
@@ -33,6 +35,15 @@
         display: flex;
         flex-direction: column;
         gap: 2px;
+    }
+    .sidebar p {
+        font-size: 13px;
+        text-align: center;
+        color: aliceblue;
+    }
+    .sidebar hr {
+        width: 100%;
+        color: aliceblue;
     }
     .sidebar section {
         display: flex;

@@ -12,7 +12,7 @@
 
 <style>
     .button-img {
-        animation-duration: 0.2s;
+        transition: 0.03s;
     }
     .button-img:hover {
         rotate: 5deg;

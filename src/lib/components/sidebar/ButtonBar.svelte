@@ -1,6 +1,6 @@
 <script>
     import Button from "../Button.svelte";
-    const badges = [
+    const buttons = [
         {
             name: "onio.club",
             link: "https://onio.club",
@@ -21,42 +21,28 @@
             link: "https://hackclub.com/",
             image: "/buttons/hackclub.png",
         },
-        {
-            name: "winbows",
-            link: "https://winbows.neocities.org/",
-            image: "/buttons/winbows-btn.png",
-        },
-        {
-            name: "neovim",
-            link: "#",
-            image: "/buttons/neovim.gif",
-        },
-        {
-            name: "fedi41",
-            link: "https://fedi41.com/",
-            image: "/buttons/fedi41.png",
-        },
     ];
 </script>
 
-<div class="badges">
-    {#each badges as badge}
-        <Button name={badge.name} link={badge.link} gif={badge.image}></Button>
+<div class="buttons">
+    {#each buttons as button}
+        <Button name={button.name} link={button.link} gif={button.image}
+        ></Button>
     {/each}
 </div>
 
 <style>
-    .badges {
+    .buttons {
         display: flex;
         flex-direction: column;
         align-items: center;
     }
 
-    .badges a {
+    .buttons a {
         margin: 0;
         padding: 0;
     }
-    .badges img {
+    .buttons img {
         width: 88px;
         height: 31px;
         margin: 0;

@@ -3,9 +3,18 @@
 </script>
 
 {#if link == "#"}
-    <img src={gif} alt={name} />
+    <img class="button-img" src={gif} alt={name} />
 {:else}
     <a href={link} target="_blank" class="badge">
-        <img src={gif} alt={name} />
+        <img class="button-img" src={gif} alt={name} />
     </a>
 {/if}
+
+<style>
+    .button-img {
+        animation-duration: 0.2s;
+    }
+    .button-img:hover {
+        rotate: 5deg;
+    }
+</style>

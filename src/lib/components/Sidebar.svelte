@@ -1,5 +1,5 @@
 <script>
-    import ButtonBar from "./ButtonBar.svelte";
+    import ButtonBar from "./sidebar/ButtonBar.svelte";
 </script>
 
 <div class="sidebar">
@@ -9,7 +9,9 @@
     <section>
         <p>My favorite Sites!</p>
         <ButtonBar></ButtonBar>
-        <img src="/assets/morebuttons.png" alt="" />
+        <a href="/buttons" class="more-buttons-link">
+            <img src="/assets/morebuttons.png" alt="more buttons" />
+        </a>
         <iframe
             src="//incr.easrng.net/badge?key=fedi41"
             style="background: url(//incr.easrng.net/bg.gif)"
@@ -50,5 +52,12 @@
         flex-direction: column;
         align-items: center;
         gap: 0;
+    }
+    .more-buttons-link img {
+        content: url("/assets/morebuttons.png");
+    }
+    .more-buttons-link img:hover {
+        content: url("/assets/morebuttons_color.png");
+        rotate: 9deg;
     }
 </style>

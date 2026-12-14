@@ -20,6 +20,13 @@
             [@fedi41]
         </a>
     </li>
+    <li>
+        Hackclub slack: <a
+            href="https://hackclub.enterprise.slack.com/team/U0ACE3UH351"
+        >
+            [Fedor]
+        </a>
+    </li>
 </ul>
 <h2>My coding activity btw</h2>
 <a

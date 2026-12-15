@@ -3,8 +3,7 @@
     import favicon from "/assets/favicon.svg";
     import type { LayoutProps } from "./$types";
     import Background from "#lib/components/background/Background.svelte";
-    import Window from "#lib/components/Window.svelte";
-    import BottomBar from "#lib/components/BottomBar.svelte";
+    import MainPage from "#lib/components/MainPage.svelte";
     import Sidebar from "#lib/components/sidebar/Sidebar.svelte";
 
     let { children }: LayoutProps = $props();
@@ -16,9 +15,8 @@
 
 <Background />
 
-<Window>
+<MainPage>
     {@render children()}
-    <BottomBar />
-</Window>
+</MainPage>
 
 <Sidebar />

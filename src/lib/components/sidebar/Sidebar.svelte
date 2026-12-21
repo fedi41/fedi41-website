@@ -24,6 +24,14 @@
                 height="31"
                 frameborder="0"
             ></iframe>
+            <hr />
+            <div class="links">
+                <a href="/">home</a>
+                <a href="/about">about</a>
+                <a href="/guestbook">guestbook</a>
+                <a href="/links">links</a>
+                <a href="/test">test</a>
+            </div>
         </section>
     </div>
     <div class="bottom">
@@ -34,6 +42,14 @@
 </div>
 
 <style>
+    .links {
+        font-size: 10px;
+        font-weight: bold;
+        text-align: center;
+    }
+    .links a {
+        color: black;
+    }
     .sidebar .bottom {
         margin-top: auto;
     }

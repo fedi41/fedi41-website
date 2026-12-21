@@ -23,6 +23,10 @@
                 height="31"
                 frameborder="0"
             ></iframe>
+            <script
+                type="text/javascript"
+                src="https://counter.websiteout.com/js/35/0/0/1"
+            ></script>
             <hr />
             <div class="links">
                 <a href="/">home</a>

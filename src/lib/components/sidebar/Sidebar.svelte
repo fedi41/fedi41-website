@@ -7,7 +7,6 @@
         <section style="color: #5522ff;">--^.^--</section>
         <hr />
         <section>
-            <p>My favorite Sites!</p>
             <ButtonBar></ButtonBar>
             <a href="/buttons" class="more-buttons-link">
                 <img

@@ -1,18 +1,22 @@
-/*@import url('https://fonts.googleapis.com/css2?family=DM+Mono&display=swap');*/
-
+@import url('https://fonts.googleapis.com/css2?family=Hanalei+Fill&display=swap');
 
 @font-face {
-    font-family: "JetBrainsMono Font";
+    font-family: "JetBrainsMono";
     src: url("/fonts/JetBrainsMono-Regular.woff2") format("woff2");
+    /*
     font-weight: normal;
     font-style: normal;
+*/
 }
 
 
 :root {
-    font-family: "JetBrainsMono Font", monospace;
+    font-family: "JetBrainsMono", monospace;
     background: #eee;
     color: #111;
+}
+
+p {
     line-height: 20px;
 }
 
@@ -21,6 +25,11 @@
 }
 a {
     color: blue;
+}
+
+.heading {
+    font-family: "Hanalei Fill", cursive;
+    color: #282828;
 }
 
 body {

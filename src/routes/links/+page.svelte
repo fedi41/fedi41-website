@@ -1,4 +1,4 @@
-<h1>Where you can find me</h1>
+<h1 class="heading">Where you can find me</h1>
 <ul>
     <li>GitHub: <a href="https://github.com/fedi41">[fedi41]</a></li>
     <li>YouTube: <a href="https://youtube.com/@Fedi4Code">[@Fedi41Code]</a></li>
@@ -28,7 +28,7 @@
         </a>
     </li>
 </ul>
-<h2>My coding activity btw</h2>
+<h2 class="heading">My coding activity btw</h2>
 <a
     href="https://heatmap.shymike.dev?id=36773&rounding=10&labels=true&year=current&theme=light&standalone=true"
     title="Click to view detailed data for each day!"
